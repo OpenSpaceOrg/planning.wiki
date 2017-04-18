@@ -1,0 +1,1 @@
+* selecting talks didn't work properly (possible b/c IDs were missing)
