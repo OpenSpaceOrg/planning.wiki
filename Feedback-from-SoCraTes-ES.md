@@ -1,1 +1,2 @@
 * selecting talks didn't work properly (possible b/c IDs were missing)
+* data entry is not very convenient. Reordering the columns helped a bit. Defaults missing, rooms and times could be dropdown/auto-complete
